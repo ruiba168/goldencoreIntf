@@ -1,4 +1,4 @@
-package com.lxsun.trade.goldencore;
+package com.lxsun.trade.goldencoreintf;
 
 public interface GoldenCore {
     int onDepth(boolean isBid, int price, int size, boolean snapshotCompleted, long currTime);
