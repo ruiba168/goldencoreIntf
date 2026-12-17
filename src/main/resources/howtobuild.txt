@@ -1,0 +1,2 @@
+//build with thinJar
+./gradlew  clean jar
