@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'com.gradleup.shadow' version('9.2.2')
+}
+
+
+group = 'com.lxsun.trade.goldencoreintf'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    maven {
+        url "http://maven.bookmap.com/maven2/releases/"
+        allowInsecureProtocol = true
+    }
+}
+
+dependencies {
+}
+
+jar {
+    archiveFileName='goldencoreintf.jar'
+    into 'resources', {
+        from 'resources'
+    }
+}
